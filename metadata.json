@@ -1,0 +1,5 @@
+{
+  "name": "OptiLoad - 3D Truck Load Optimizer",
+  "description": "A high-performance logistics tool for 3D bin packing, weight distribution, and LIFO sequence optimization using React-Three-Fiber and custom heuristics.",
+  "requestFramePermissions": []
+}
